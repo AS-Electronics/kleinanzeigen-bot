@@ -1,5 +1,8 @@
-[phases.build]
-cmds = ["pip install -r requirements.txt"]
+[phases.setup]
+nixPkgs = ["python311", "python311Packages.pip"]
+
+[phases.install]
+cmds = ["pip install requests beautifulsoup4"]
 
 [start]
 cmd = "python3 kleinanzeigen_bot_final.py"
