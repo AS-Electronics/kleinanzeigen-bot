@@ -1,0 +1,1 @@
+worker: python3 kleinanzeigen_bot_final.py
